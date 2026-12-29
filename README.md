@@ -20,4 +20,14 @@ France and its 35,000 communes, in French: population, economy, risks, water, en
 
 ---
 
+## And a game: [EoGIS Conquest](https://github.com/justeau/eogis-conquest)
+
+A turn-based fantasy strategy game, also in a single HTML file: raise an army, move your heroes across Europe and take seven great cities. In English and French, on a computer or a phone.
+
+**[Play online](https://justeau.github.io/eogis-conquest/)** · [Download the file](https://github.com/justeau/eogis-conquest/releases/latest/download/EoGIS-Conquest.html)
+
+[![EoGIS Conquest: home page with the campaign, single battle and training](https://raw.githubusercontent.com/justeau/eogis-conquest/main/docs/home.jpg)](https://justeau.github.io/eogis-conquest/)
+
+---
+
 Found wrong data, or know a good open source to add? Open an issue in the project.
